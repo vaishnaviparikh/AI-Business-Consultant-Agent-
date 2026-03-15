@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Strategos — AI Strategy Consultant</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Geist+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#07080a;--surface:#0e0f12;--surface2:#141519;
+  --border:#1e2028;--border2:#2a2c38;
+  --gold:#b8973a;--gold-l:#d4ad4f;--gold-dim:rgba(184,151,58,0.12);--gold-dim2:rgba(184,151,58,0.06);
+  --green:#3a8c5c;--green-dim:rgba(58,140,92,0.12);
+  --blue:#3a6a8c;--blue-dim:rgba(58,106,140,0.12);
+  --red:#8c3a3a;--red-dim:rgba(140,58,58,0.12);
+  --purple:#6a3a8c;--purple-dim:rgba(106,58,140,0.12);
+  --text:#ede8df;--text-muted:#555a6a;--text-sub:#8a8a95;
+  --radius:2px;--mono:'Geist Mono',monospace;--serif:'Cormorant Garamond',serif;--sans:'DM Sans',sans-serif;
+}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;}
+#apiGate{position:fixed;inset:0;background:rgba(7,8,10,0.97);display:flex;align-items:center;justify-content:center;z-index:999;backdrop-filter:blur(4px);}
+.gate-card{width:420px;border:1px solid var(--border2);background:var(--surface);padding:36px;animation:fadeIn .35s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.gate-emblem{font-family:var(--serif);font-size:28px;color:var(--gold);width:56px;height:56px;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;position:relative;}
+.gate-emblem::before{content:'';position:absolute;inset:-6px;border:1px
